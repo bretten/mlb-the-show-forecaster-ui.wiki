@@ -12,7 +12,7 @@ In the root dir:
    - `dashboard` - The main component for the administrative section that displays everything
    - `feedback` - Any component relating to giving user feedback
    - `season` - Provides (MLB) season-related functionality
-   - `signalr` - Real-time messaging to the ASP.NET Core app
+   - `signalr` - Real-time messaging to the backend app
    - `Layout.tsx` - Displays the layout
    - `LayoutProvider.tsx` - Provider for `src/contexts/LayoutContext.ts`, for any state relating to the layout (such as `IsLoading`)
    - `NavBar.tsx` - Navigation component
